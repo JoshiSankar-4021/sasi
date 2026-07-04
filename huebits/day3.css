@@ -1,0 +1,19 @@
+/*  */
+ h2{
+                color: blue;
+                text-align: center;
+            }
+
+            .csm{
+                color: orange;
+                text-align: center;
+            }
+
+            #cse{
+                color: purple;
+                text-align: center;
+            }
+
+            *{
+                color: brown;
+            }
